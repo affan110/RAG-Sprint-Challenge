@@ -1,6 +1,3 @@
-# ===== README.md =====
-# Short README (copy to README.md)
-
 
 Financial RAG Q&A with Agent Capabilities
 =========================================
